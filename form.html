@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Форма регистрации</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Форма регистрации</h1>
+
+<form action="handler.php" method="post">
+
+    <div>
+        <label for="client-name">Ваше имя</label>
+        <input type="text" id="client-name" name="clientName" placeholder="Введите имя">
+    </div>
+
+    <div>
+        <label for="user-password">Пароль</label>
+        <input type="password" id="user-password" name="userPassword" placeholder="Введите пароль">
+    </div>
+
+    <div>
+        <label for="about-me">О себе</label>
+        <textarea id="about-me" name="aboutMe" rows="5" cols="40" placeholder="Расскажите о себе"></textarea>
+    </div>
+
+    <p>Выберите ваши интересы</p>
+
+    <div>
+        <label><input checked type="checkbox" name="interests" value="programming">Программирование</label>
+        <label><input type="checkbox" name="interests" value="design">Дизайн</label>
+        <label><input type="checkbox" name="interests" value="testing">Тестирование</label>
+    </div>
+
+    <p>Выберите пол</p>
+
+    <div>
+        <label><input checked type="radio" name="gender" value="male">Мужской</label>
+        <label><input type="radio" name="gender" value="female">Женский</label>
+    </div>
+
+    <div>
+        <label for="user-city">Город</label>
+        <select id="user-city" name="userCity">
+            <option value="" disabled selected>Выберите город</option>
+            <option value="novosibirsk">Новосибирск</option>
+            <option value="moscow">Москва</option>
+            <option value="kazan">Казань</option>
+        </select>
+    </div>
+
+    <div>
+        <label for="user-languages">Языки программирования</label>
+        <select id="user-languages" name="userLanguages" multiple size="3">
+            <option value="python" selected>Python</option>
+            <option value="java">Java</option>
+            <option value="c#">C#</option>
+        </select>
+    </div>
+
+    <div>
+        <button type="submit">Отправить заявку</button>
+    </div>
+
+    <p><a href="index.html">Вернуться на главную страницу</a></p>
+
+</form>
+</body>
+</html>
